@@ -10,9 +10,9 @@ namespace PetFolio.Application.UseCases.Pets.Register
 {
     public class RegisterPetUseCase
     {
-        public ResponseRegisteredPetJSON Execute(RequestPetJSON request)
+        public ResponsePetJSON Execute(RequestPetJSON request)
         {
-            return new ResponseRegisteredPetJSON()
+            return new ResponsePetJSON()
             {
                 Id = 7,
                 Name = request.Name

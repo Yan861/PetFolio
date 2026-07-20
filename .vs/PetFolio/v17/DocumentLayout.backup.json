@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0678182B-803F-421F-AE7D-178C69C9A99E}|PetFolio.API\\PetFolio.API.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0678182B-803F-421F-AE7D-178C69C9A99E}|PetFolio.API\\PetFolio.API.csproj|solutionrelative:petfolio.api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.application\\usecases\\pets\\getall\\getallpetsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|solutionrelative:petfolio.application\\usecases\\pets\\getall\\getallpetsusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\responses\\responseallpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\responses\\responseallpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\responses\\responseshortpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\responses\\responseshortpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\responses\\responseerrorjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\responses\\responseerrorjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.application\\usecases\\pets\\update\\updatepetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|solutionrelative:petfolio.application\\usecases\\pets\\update\\updatepetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.application\\usecases\\pets\\register\\registerpetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9090848-4522-4D17-B87E-DF183EA95FBB}|PetFolio.Application\\PetFolio.Application.csproj|solutionrelative:petfolio.application\\usecases\\pets\\register\\registerpetusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\responses\\responseregisteredpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\responses\\responseregisteredpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\requests\\requestpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\requests\\requestpetjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|c:\\users\\yan86\\desktop\\pessoal\\projetos\\petfolio\\petfolio.communication\\enums\\pettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C28364FD-4570-43D3-A817-2FABCF2DDC06}|PetFolio.Communication\\PetFolio.Communication.csproj|solutionrelative:petfolio.communication\\enums\\pettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAllPetsUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\GetAll\\GetAllPetsUseCase.cs",
+              "RelativeDocumentMoniker": "PetFolio.Application\\UseCases\\Pets\\GetAll\\GetAllPetsUseCase.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\GetAll\\GetAllPetsUseCase.cs",
+              "RelativeToolTip": "PetFolio.Application\\UseCases\\Pets\\GetAll\\GetAllPetsUseCase.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T20:39:31.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseAllPetJSON.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseAllPetJSON.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Responses\\ResponseAllPetJSON.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseAllPetJSON.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Responses\\ResponseAllPetJSON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T20:34:00.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResponseShortPetJSON.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseShortPetJSON.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Responses\\ResponseShortPetJSON.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseShortPetJSON.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Responses\\ResponseShortPetJSON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T18:43:44.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResponseErrorJSON.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseErrorJSON.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Responses\\ResponseErrorJSON.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseErrorJSON.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Responses\\ResponseErrorJSON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T18:11:01.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdatePetUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\Update\\UpdatePetUseCase.cs",
+              "RelativeDocumentMoniker": "PetFolio.Application\\UseCases\\Pets\\Update\\UpdatePetUseCase.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\Update\\UpdatePetUseCase.cs",
+              "RelativeToolTip": "PetFolio.Application\\UseCases\\Pets\\Update\\UpdatePetUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-19T03:07:53.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterPetUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\Register\\RegisterPetUseCase.cs",
+              "RelativeDocumentMoniker": "PetFolio.Application\\UseCases\\Pets\\Register\\RegisterPetUseCase.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Application\\UseCases\\Pets\\Register\\RegisterPetUseCase.cs",
+              "RelativeToolTip": "PetFolio.Application\\UseCases\\Pets\\Register\\RegisterPetUseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-18T00:17:44.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResponseRegisteredPetJSON.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseRegisteredPetJSON.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Responses\\ResponseRegisteredPetJSON.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Responses\\ResponseRegisteredPetJSON.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Responses\\ResponseRegisteredPetJSON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:36:54.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PetType.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Enums\\PetType.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Enums\\PetType.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Enums\\PetType.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Enums\\PetType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:20:38.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RequestPetJSON.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Requests\\RequestPetJSON.cs",
+              "RelativeDocumentMoniker": "PetFolio.Communication\\Requests\\RequestPetJSON.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.Communication\\Requests\\RequestPetJSON.cs",
+              "RelativeToolTip": "PetFolio.Communication\\Requests\\RequestPetJSON.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:18:19.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.API\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "PetFolio.API\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\Users\\yan86\\Desktop\\Pessoal\\Projetos\\PetFolio\\PetFolio.API\\Controllers\\PetController.cs",
+              "RelativeToolTip": "PetFolio.API\\Controllers\\PetController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T19:12:08.891Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
